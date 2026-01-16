@@ -1,0 +1,13 @@
+[package]
+name = "app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1"
+tokio = { version = "1", features = ["macros", "net", "time", "rt-multi-thread", "io-util"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+dshare_core = { path = "../core" }
+dshare_net = { path = "../net" }
+dshare_input = { path = "../input" }

@@ -1,0 +1,1 @@
+/Users/dahohawley/Work/personalProject/dShare/target/debug/libdshare_core.rlib: /Users/dahohawley/Work/personalProject/dShare/crates/core/src/lib.rs /Users/dahohawley/Work/personalProject/dShare/crates/core/src/protocol.rs
